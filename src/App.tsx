@@ -62,6 +62,19 @@ const App = () => (
                   <Route path="*" element={<NotFound />} />
                 </Routes>
               </main>
+              <footer className="border-t bg-background px-6 py-4">
+                <div className="text-center text-sm text-muted-foreground">
+                  Created by{" "}
+                  <a
+                    href="https://jellyfishtechnologies.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-primary hover:underline"
+                  >
+                    Jellyfish Technologies
+                  </a>
+                </div>
+              </footer>
             </div>
           </div>
         </SidebarProvider>
