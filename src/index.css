@@ -1,0 +1,207 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  /* AWS Theme - Orange/Amber Branding */
+  :root.aws-theme {
+    --background: 0 0% 100%;
+    --foreground: 24 10% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 24 10% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 24 10% 10%;
+
+    --primary: 27 96% 51%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 33 100% 96%;
+    --secondary-foreground: 24 10% 10%;
+
+    --muted: 33 100% 96%;
+    --muted-foreground: 25 10% 45%;
+
+    --accent: 36 100% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 30 54% 90%;
+    --input: 30 54% 90%;
+    --ring: 27 96% 51%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 24 10% 10%;
+    --sidebar-foreground: 33 100% 96%;
+    --sidebar-primary: 27 96% 51%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 25 25% 15%;
+    --sidebar-accent-foreground: 33 100% 96%;
+    --sidebar-border: 25 25% 15%;
+    --sidebar-ring: 27 96% 51%;
+  }
+
+  /* Azure Theme - Blue Branding */
+  :root.azure-theme {
+    --background: 0 0% 100%;
+    --foreground: 213 31% 13%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 213 31% 13%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 213 31% 13%;
+
+    --primary: 207 100% 48%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 207 44% 95%;
+    --secondary-foreground: 213 31% 13%;
+
+    --muted: 207 44% 95%;
+    --muted-foreground: 210 13% 46%;
+
+    --accent: 195 100% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 210 40% 88%;
+    --input: 210 40% 88%;
+    --ring: 207 100% 48%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 213 31% 13%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 207 100% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 211 39% 18%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 211 39% 18%;
+    --sidebar-ring: 207 100% 48%;
+  }
+
+  /* AWS Dark Theme */
+  .dark.aws-theme {
+    --background: 24 10% 10%;
+    --foreground: 33 100% 96%;
+
+    --card: 25 15% 14%;
+    --card-foreground: 33 100% 96%;
+
+    --popover: 25 15% 14%;
+    --popover-foreground: 33 100% 96%;
+
+    --primary: 27 96% 51%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 25 25% 15%;
+    --secondary-foreground: 33 100% 96%;
+
+    --muted: 25 25% 15%;
+    --muted-foreground: 30 30% 65%;
+
+    --accent: 36 100% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 33 100% 96%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 25 25% 15%;
+    --input: 25 25% 15%;
+    --ring: 27 96% 51%;
+
+    --sidebar-background: 24 10% 10%;
+    --sidebar-foreground: 33 100% 96%;
+    --sidebar-primary: 27 96% 51%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 25 25% 15%;
+    --sidebar-accent-foreground: 33 100% 96%;
+    --sidebar-border: 25 25% 15%;
+    --sidebar-ring: 27 96% 51%;
+  }
+
+  /* Azure Dark Theme */
+  .dark.azure-theme {
+    --background: 213 31% 13%;
+    --foreground: 210 40% 98%;
+
+    --card: 211 39% 18%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 211 39% 18%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 207 100% 48%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 211 39% 18%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 211 39% 18%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 195 100% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 211 39% 18%;
+    --input: 211 39% 18%;
+    --ring: 207 100% 48%;
+
+    --sidebar-background: 213 31% 13%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 207 100% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 211 39% 18%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 211 39% 18%;
+    --sidebar-ring: 207 100% 48%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
